@@ -1,0 +1,75 @@
+Replit AI Prompt: Build a Multi-Page Website for Zapa Technologies
+
+Project: Create a professional, multi-page, and fully responsive website for a software development company.
+
+Company Name: Zapa Technologies (zapatechnologies.com)
+
+Core Business: Zapa Technologies is a premier software development company specializing in creating advanced custom applications for the retail, ecommerce, hospitality, and healthcare industries. Our services extend beyond development to include comprehensive marketing strategies and workflow automation, providing clients with a complete, out-of-the-box solution.
+
+Key Services to Highlight:
+
+Custom Software Development: For retail, ecommerce, hospitality, and healthcare.
+
+Deep-Dive Marketing: Comprehensive marketing strategies and execution.
+
+Workflow Automation: Building automated systems to streamline client operations.
+
+Complete Solution Packages: We handle everything from the initial build to ongoing marketing and optimization.
+
+Technical & Design Requirements:
+
+Pages: The website must be multi-page. Required pages include:
+
+Homepage: A compelling hero section, introduction to services, and a strong call-to-action.
+
+Services: A detailed page breaking down our four core service areas.
+
+Portfolio: A dedicated page to showcase our work.
+
+About Us: Information about our company mission and team.
+
+Contact: A contact form and our business information.
+
+Responsiveness: The site must be fully responsive and mobile-first. Ensure it looks and functions perfectly at major breakpoints (mobile, tablet, desktop).
+
+Color Palette: Implement a professional and vibrant color scheme using:
+
+Primary: A bold Yellow/Orange (e.g., #FFB347 or #FDB813)
+
+Secondary: Navy Blue (e.g., #003366 or #0A2463)
+
+Neutrals: Pure White (#FFFFFF) and Jet Black (#000000 or #1A1A1A)
+
+UI/UX: The design should be modern, clean, and visually appealing. Use the yellow/orange for accents, buttons, and highlights to create a dynamic feel against the dark and blue backgrounds.
+
+Portfolio Page Specifics:
+
+Create a dedicated portfolio page titled "Our Work" or "Portfolio".
+
+Portfolio Items: Feature the following client websites. If possible, display a screenshot or a visual snippet of each site in a responsive grid or card layout.
+
+www.hubstix.com
+
+www.korapod.com
+
+www.beeztic.com
+
+www.petzapa.com
+
+www.beeztic.pro
+
+www.zen.co.uk
+
+www.lancashiretextiles.com
+
+www.wilko.com
+
+www.spencergas.com
+
+www.tksupportltd.com
+
+Each portfolio item should be clickable, linking directly to the live client website.
+
+Instructions for Replit AI:
+Generate the complete codebase for this website. This includes all necessary HTML files for each page, a central CSS file (or SCSS) for styling that implements the color theme and responsiveness, and any base JavaScript for interactive elements like the mobile navigation menu and contact form. The final output should be a fully functional, static website ready to be hosted.
+
